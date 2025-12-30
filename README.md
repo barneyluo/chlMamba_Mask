@@ -1,5 +1,12 @@
 This document details the **Linux-only** environment setup (WSL is supported) for running the chlMamba+Mask R-CNN chloroplast segmentation model, including Conda environment creation, dependency installation (CUDA 12.6), and backbone file configuration.
 
+Example of Chloroplast Segmentation Inference Result
+Below is a visual demonstration of the chlMamba+Mask R-CNN model's segmentation performance (inference result sample):
+
+<div align="center">
+  <img src="./inference_results_t/vis_000079.jpg" alt="chlMamba+Mask R-CNN Chloroplast Segmentation Result" width="80%">
+</div>
+
 ## 1. Prerequisites
 - **Mandatory**: Linux environment (Ubuntu 20.04/22.04 recommended). If using Windows, set up **Windows Subsystem for Linux (WSL)** first:
   ```bash
